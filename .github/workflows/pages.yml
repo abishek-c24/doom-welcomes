@@ -1,4 +1,5 @@
 name: Deploy Doom Welcomes
+# GitHub Pages is configured to deploy this generated static site.
 
 on:
   push:
