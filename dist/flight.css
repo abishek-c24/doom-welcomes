@@ -1,0 +1,23 @@
+.rescue-flight{
+  position:fixed;top:0;left:0;z-index:36;
+  width:clamp(78px,min(11.6vw,18svh),186px);
+  pointer-events:none;will-change:transform
+}
+.rescue-flight .pilot{
+  position:relative;display:block;width:100%;height:auto;clip-path:url(#rescue)
+}
+.rescue-flight{filter:drop-shadow(0 5px 5px #00181240)}
+html:has(dialog[open],#mainnav.open) .rescue-flight{visibility:hidden}
+@media(max-width:820px){.rescue-flight{width:clamp(60px,18vw,96px)}}
+.still .rescue-flight{position:absolute;will-change:auto}
+html:not(.still) .rescue-flight{transition:opacity .23s ease}
+.rescue-flight.over-copy{opacity:.28}
+.rescue-flight .thrusters{position:absolute;inset:0;opacity:0}
+.thrusters:before,.thrusters:after{
+  content:"";position:absolute;top:35%;left:71%;width:51%;height:7%;
+  transform-origin:left center;transform:rotate(-33deg);
+  background:radial-gradient(ellipse at left,#fff 6%,#95faff 16%,#19bfff99 41%,transparent 71%);
+  filter:drop-shadow(0 0 3px #31cfff);border-radius:50%
+}
+.thrusters:after{left:85%;top:34%;width:70%;transform:rotate(-25deg)}
+.still .thrusters{display:none}

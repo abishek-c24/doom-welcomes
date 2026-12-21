@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abishek C — Jack of All Trades</title>
+<meta name="description" content="Explore Abishek C’s engineering portfolio. Embedded devices, wearable AI, full-stack development and cybersecurity in Chennai, India.">
+<meta name="theme-color" content="#000000">
+<script>
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('still')
+try {
+  if(localStorage.getItem('portfolio-theme')==='light')document.documentElement.classList.add('light')
+} catch {}
+</script>
+<link rel="preload" as="font" href="assets/bodoni-moda-latin-standard-normal.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="inter.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/flight-reference.png">
+<link rel="icon" href="assets/ac.svg">
+<link rel="preload" as="image" href="assets/suit.png">
+<link rel="preload" as="image" href="assets/doom.png">
+
+<link rel="stylesheet" href="theatre.css">
+<link rel="stylesheet" href="deck.css">
+<link rel="stylesheet" href="room.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="noir.css">
+<link rel="stylesheet" href="archive.css">
+<link rel="stylesheet" href="orbit.css">
+<link rel="stylesheet" href="edition.css">
+<link rel="stylesheet" href="aura.css">
+<link rel="stylesheet" href="timeline.css">
+<link rel="stylesheet" href="process.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="ink.css">
+<link rel="stylesheet" href="widow.css">
+<link rel="stylesheet" href="flight.css">
+<link rel="stylesheet" href="daylight.css">
+<link rel="stylesheet" href="search.css">
+<link rel="stylesheet" href="prologue.css">
+<link rel="stylesheet" href="contact.css">
+<script defer src="motion.js"></script>
+<script>
+if(!location.hash && !document.documentElement.classList.contains('still')){
+  document.documentElement.classList.add('arriving')
+  window.addEventListener('DOMContentLoaded',()=>document.documentElement.classList.remove('arriving'),{once:true})
+}
+</script>
+</head>
+<body>
+<dialog id="prologue" autofocus aria-labelledby="welcome">
+  <div id="court">
+    <h2 id="welcome">
+      <span class="title-word">DOOM</span>
+      <svg class="doom-type" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="patina" x2="0" y2="1">
+            <stop stop-color="#8da997"/>
+            <stop offset=".34" stop-color="#62836d"/>
+            <stop offset=".75" stop-color="#315540"/>
+            <stop offset="1" stop-color="#142c21"/>
+          </linearGradient>
+          <path id="round-letter" fill-rule="evenodd" d="M115 0Q230 0 230 87V273Q230 360 115 360T0 273V87Q0 0 115 0ZM115 57Q92 57 92 83V277Q92 303 115 303T138 277V83Q138 57 115 57Z"/>
+        </defs>
+        <g fill="url(#patina)">
+          <path fill-rule="evenodd" d="M0 4H120Q226 4 226 91V269Q226 356 120 356H0ZM91 65V295H103Q135 295 135 265V95Q135 65 103 65Z"/>
+          <use href="#round-letter" x="238"/>
+          <use href="#round-letter" x="480"/>
+          <path d="M722 4H832L861 168 890 4H1000V356H924V159L887 356H835L798 159V356H722Z"/>
+        </g>
+      </svg>
+      <span class="salute"><span>WELCOMES</span> <span>YOU</span></span>
+    </h2>
+    <div class="monarch">
+      <img class="sovereign" alt="" src="assets/sovereign.png" width="2048" height="1150" fetchpriority="high">
+    </div>
+  </div>
+  <button class="skip" aria-label="Skip intro">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 7 7-7 7m8-14 7 7-7 7"/></svg>
+  </button>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="silver-light" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+  <feConvolveMatrix order="3" kernelMatrix="0 -1 0 -1 10 -1 0 -1 0" divisor="6" preserveAlpha="true"/>
+  <feComponentTransfer>
+    <feFuncR type="gamma" amplitude="1.02" exponent=".78"/>
+    <feFuncG type="gamma" amplitude="1.08" exponent=".72"/>
+    <feFuncB type="gamma" amplitude="1.04" exponent=".74"/>
+  </feComponentTransfer>
+</filter>
+<clipPath id="royal-cut" clipPathUnits="objectBoundingBox">
+<path transform="scale(.00048828125 .00086956522)" d="M213 1150L217 1126 241 1116 244 1101 302 1087 339 1064 345 1046Q313 982 335 963L347 963Q372 992 419 1036L567 947 619 918 649 908 679 887Q716 843 739 791L758 749Q720 658 770 619L810 577Q776 567 785 550Q829 470 852 345C872 241 890 186 969 161Q1050 141 1106 224Q1164 316 1195 401Q1200 414 1219 417Q1423 438 1506 628Q1631 586 1715 539L1762 467 1799 424Q1828 356 1851 371Q1868 381 1832 475L1863 506 1932 492 1997 473 2027 472 2027 497 1962 559 1913 585 1887 637Q1859 662 1762 689Q1705 752 1573 812Q1458 870 1380 818L1318 758Q1279 804 1253 932L1261 1150 770 1150Q812 1094 781 990L760 963 673 1017 423 1150Z"/>
+</clipPath>
+<clipPath id="cloak-cut" clipPathUnits="objectBoundingBox">
+<path transform="scale(.0017361111 .0013642565)" d="M1 455 Q10 429 31 406 L78 357 Q84 347 80 333 C72 316 87 280 116 290 Q128 266 175 264 C152 253 161 232 177 221 Q213 196 213 134 Q215 79 235 65 C270 2 293 -5 339 10 C403 29 418 96 475 111 L502 127 Q555 126 570 176 C580 213 566 224 573 252 Q583 332 552 365 C546 416 565 471 536 557 Q526 610 516 733 H164 Q150 602 114 532 L80 546 Q26 545 9 504 Q0 482 1 455Z"/>
+</clipPath>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.56v-2.14c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.77.12 3.06a4.46 4.46 0 0 1 1.18 3.1c0 4.42-2.69 5.39-5.26 5.68.42.36.78 1.06.78 2.15v3.13c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .8"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="2" fill="currentColor" stroke="none"/><path stroke="var(--cutout,#f8f5ed)" stroke-width="2.7" stroke-linecap="butt" d="M6 9v10m0-14v2.6M11 9v10m0-5a3.5 3.5 0 117 0v5"/></symbol>
+<symbol id="email" viewBox="0 0 24 24"><rect x="1.8" y="4.5" width="20.4" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+
+</defs></svg>
+<a class="skip-link" href="#work">Skip to projects</a>
+
+<main>
+<section id="home">
+<header class="mast">
+<a href="#home" class="brand"><img src="assets/ac.svg" alt=""><span>Abishek C</span></a>
+<nav id="mainnav" aria-label="Portfolio"><a href="#about">About</a><a href="#process">Process</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#archive">GitHub</a><div class="history"><button aria-expanded="false" aria-controls="history-links">Experience <span>⌄</span></button><div id="history-links"><a href="#experience">Experience</a><a href="#education">Education</a><a href="#leadership">Leadership</a><a href="#achievements">Achievements</a><a href="#workshops">Workshops</a></div></div><a href="#contact">Contact</a></nav>
+<div class="mast-tools">
+<button id="theme" type="button" aria-label="Light mode" aria-pressed="false">
+<svg viewBox="-50 -50 100 100" aria-hidden="true">
+<circle r="45"/><circle r="39" stroke-dasharray="1 4.1" stroke-width="5"/>
+<path class="rays" d="M0-34 7-17 24-24 17-7 34 0 17 7 24 24 7 17 0 34-7 17-24 24-17 7-34 0-17-7-24-24-7-17Z"/>
+<circle class="sun" r="12" fill="currentColor"/>
+<path class="moon" d="M5-21A21 21 0 1 0 21 6 18 18 0 0 1 5-21ZM13-16 15-10 21-8 15-6 13 0 11-6 5-8 11-10Z" fill="currentColor"/>
+</svg></button>
+<button class="copy-address" aria-label="Copy email" aria-live="polite"><svg class="ico"><use href="#email"/></svg><span>Copy email</span></button>
+</div>
+<button class="hamb" aria-label="Menu" aria-controls="mainnav" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="show">
+<div class="intro">
+<div class="sketch" aria-hidden="true"></div>
+<div class="signature">Jack of all trades</div>
+<h1 aria-label="Abishek C"><span aria-hidden="true">Abishek</span> <em aria-hidden="true">C.</em></h1>
+<p>I build connected devices and teach them to understand movement.</p>
+<div class="actions">
+<a class="primary" href="#work">Explore projects <svg class="ico"><use href="#arrow"/></svg></a>
+<a class="cv" download="Abishek-C-Resume.pdf" href="assets/resume.pdf"><svg class="ico"><use href="#download"/></svg>Résumé</a>
+</div>
+
+</div>
+<div class="etch" aria-hidden="true"></div>
+<div class="illusion">
+<div class="note" aria-hidden="true">Behind the mask
+<svg viewBox="0 0 125 55"><path d="M3 4Q36 64 118 19M97 17L119 18L109 36"/></svg></div>
+<button id="trick" aria-label="The identity beneath. Press Enter to reveal Abishek, use arrows to move the reveal and Escape to hide." aria-pressed="false">
+<span class="veil"><span class="armour-print"><img class="armour" src="assets/doom.png" alt="Doctor Doom" draggable="false" fetchpriority="high"></span></span>
+<span class="beneath" aria-hidden="true"><img src="assets/suit.png" alt="" draggable="false"></span>
+<span class="lens" aria-hidden="true"></span>
+</button>
+<button id="power" type="button" aria-pressed="false" aria-controls="trick">
+<svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="44"/><circle r="38"/><circle r="30"/><path d="M0 -41 35 20H-35Z M0 41 35 -20H-35Z"/><path d="M0 -18Q2 -3 15 0Q2 2 0 18Q-2 2 -15 0Q-2 -3 0 -18" fill="currentColor"/></svg>
+<span>Reveal identity</span></button>
+
+</div>
+</div>
+<div class="basebar">
+<div class="networks">
+<a href="https://github.com/abishek-c24" aria-label="GitHub"><svg class="ico"><use href="#git"/></svg></a>
+<a href="https://linkedin.com/in/abishekc-0a549a298" aria-label="LinkedIn"><svg class="ico"><use href="#linkedin"/></svg></a>
+<a href="mailto:born2shineyt2021@gmail.com" aria-label="Email"><svg class="ico"><use href="#email"/></svg></a></div>
+<a class="explore" href="#about"><svg class="ico"><use href="#arrow"/></svg>Scroll down</a>
+</div>
+</section>
+<div class="reel" aria-hidden="true"></div>
+<section id="about" aria-labelledby="profile-title">
+<div class="bio">
+<div class="kicker"><span></span>About me</div>
+<h2 id="profile-title">Behind the <em>mask.</em></h2>
+<p>I’m Abishek C, a third-year electronics and communication engineering student in Chennai.</p>
+<p>I like following a signal all the way from a <a class="ink" href="#process">sensor</a> to the person using it. For our gesture gloves, that meant measuring how ten fingers bend, training a <a class="ink" href="#process">neural network</a> and turning two-handed signs into speech.</p>
+<div class="bio-links"><a href="#skills" class="skills-link">Technical skills ↓</a>
+<a class="cv" href="assets/resume.pdf" download="Abishek-C-Resume.pdf"><svg class="ico"><use href="#download"/></svg>Download résumé</a></div>
+</div>
+<div class="album"><figure class="prints"><div class="proof" data-depth="0"><span><img src="assets/portrait.webp" alt="Abishek C" loading="lazy"></span><i>Chennai, India</i><b>♠</b></div></figure></div>
+</section>
+<section id="process"></section>
+<section id="skills"></section>
+<section id="work"></section>
+<section id="archive" aria-label="More GitHub projects"><div id="orbitStage"></div></section>
+<section id="lab"></section>
+<section id="experience" aria-labelledby="exp-title">
+<div class="career-view">
+<h2 id="exp-title">Experience</h2>
+<div class="career-copy">
+<article><h3>Internships</h3><small>Feb — Mar 2025</small><h4>VaultofCodes</h4><strong>Python &amp; web development intern</strong><p>I built five mini-projects to practise Python and web fundamentals.</p></article>
+<article><h3>Internships</h3><small>13 May — 13 Jun 2026</small><h4>Camware Technologies</h4><strong>Electronics manufacturing &amp; PCB intern</strong><p>I worked through five industrial PCB assignments, from supervised assembly and testing to studying a welding controller. I also laid out a buck converter in KiCad.</p></article>
+<article><h3>Internships</h3><small>Sep 2026 — Present</small><h4>DoPayment</h4><strong>Full-stack development intern</strong><p>As the sole web developer, I built a 3D website and a shared ERP for FMCG trading partners. I designed the PostgreSQL database, wrote the REST API in Node.js and connected it to React.</p></article>
+<article><h3>Freelancing</h3><small>College faculty project</small><h4>MATLAB programming</h4><strong>Numerical computing and visualization</strong><p>I translated my professor’s equations into MATLAB code and plotted the results.</p></article>
+</div>
+<div class="career-stage" aria-hidden="true"><canvas></canvas></div>
+</div>
+</section>
+<section id="education" class="record" aria-labelledby="edu-title">
+<div><h2 id="edu-title">Education</h2>
+<article><small>Aug 2024 — Jun 2028 · Expected</small><h3>Sathyabama Institute of Science and Technology</h3>
+<p>B.E. Electronics &amp; Communication Engineering<br>CGPA 8.89 after five semesters</p></article>
+<article><small>2024 · CBSE</small><h3>Shree Niketan Patasala</h3><p>Higher secondary · 85.8%</p></article></div>
+<div class="career-stage" aria-hidden="true"><canvas></canvas></div>
+</section>
+<section id="leadership" class="record" aria-labelledby="lead-title">
+<div><h2 id="lead-title">Leadership</h2>
+<article><small>March 2026</small><h3>AICTE IDEA Lab</h3><p>Appointed ambassador</p></article>
+<article><small>August 2025</small><h3>NDLI Club</h3><p>Elected club president at Sathyabama</p></article></div>
+<div class="career-stage" aria-hidden="true"><canvas></canvas></div>
+</section>
+<section id="achievements" class="record" aria-labelledby="awards-title">
+<div><h2 id="awards-title">Achievements</h2>
+<article><small>2025 · IET and SIMATS Engineering</small><h3><em>Top 10</em> IET Cyber Connect Ideathon</h3></article></div>
+<div class="career-stage" aria-hidden="true"><canvas></canvas></div>
+</section>
+<section id="workshops" class="record" aria-labelledby="ws-title">
+<div id="training"><h2 id="ws-title">Workshops</h2>
+<article><small>2024 · IIT Madras</small><h3>Cybersecurity</h3><p>I attended workshops on ethical hacking and capture the flag (CTF) at IIT Madras.</p></article>
+<aside><small>Professional learning</small><p>Tata Cybersecurity Analyst job simulation<br>CompTIA Network+ exam preparation</p></aside></div>
+<div class="career-stage" aria-hidden="true"><canvas></canvas></div>
+</section>
+</main>
+<footer id="contact">
+<div class="final-hand" aria-hidden="true"><span class="armour-print"><img src="assets/doom.png" alt="" loading="lazy"></span><div></div></div>
+<div class="calling-card">
+<div class="seal" aria-hidden="true"><img src="assets/ac.svg" alt=""></div>
+<div class="kicker">Abishek C &nbsp; / &nbsp; Chennai, India</div>
+<h2>Get in <em>touch.</em></h2>
+<div class="contact-actions">
+  <a class="mail-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=born2shineyt2021%40gmail.com" target="_blank" rel="noopener noreferrer" title="Compose in Gmail (opens a new tab)" aria-label="born2shineyt2021@gmail.com — compose in Gmail in a new tab">born2shineyt2021@gmail.com <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <button type="button" class="message-button" aria-haspopup="dialog" aria-controls="message-dialog" hidden><svg class="ico" aria-hidden="true"><use href="#email"/></svg>Send a message</button>
+</div>
+<div class="zones"><span>Chennai <time></time></span><span>Your time <time></time></span></div><div class="last-links"><button class="copy-address" aria-live="polite"><span>Copy email</span></button><a href="https://github.com/abishek-c24">GitHub</a><a href="https://linkedin.com/in/abishekc-0a549a298">LinkedIn</a><a href="assets/resume.pdf" download="Abishek-C-Resume.pdf">Résumé ↓</a></div>
+</div>
+<a class="wordmark" href="#home" aria-label="Abishek C., back to top">Abishek C.</a><div class="endline">© 2026 Abishek C<a href="#home">Back to top ↑</a></div>
+</footer>
+<dialog id="message-dialog" aria-labelledby="message-title">
+  <button class="message-close" type="button" aria-label="Close message form">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg>
+  </button>
+  <p class="message-kicker"><svg class="ico" aria-hidden="true"><use href="#email"/></svg> Get in touch</p>
+  <h2 id="message-title">Write to <em>Abishek.</em></h2>
+  <form method="post" action="https://formsubmit.co/ajax/born2shineyt2021@gmail.com">
+    <input type="hidden" name="_subject" value="New message from your portfolio">
+    <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+    <div class="message-fields">
+      <label>Your name<input name="name" autocomplete="name" maxlength="100" required autofocus></label>
+      <label>Your email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+    </div>
+    <label>Message<textarea name="message" rows="5" maxlength="3000" placeholder="What would you like to discuss?" required></textarea></label>
+    <div class="message-controls">
+      <small>Sent via <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a></small>
+      <button class="message-button" type="submit"><span>Send message</span><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </form>
+  <p role="status"></p>
+  <button type="button" class="message-retry" hidden>Open draft in Gmail ↗</button>
+</dialog>
+<button id="return" aria-label="Back to top"><svg class="ico"><use href="#arrow"/></svg></button>
+</body>
+</html>

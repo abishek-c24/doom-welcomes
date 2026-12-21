@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 106" fill="#071716" stroke="#020f0e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <linearGradient id="hood" x2=".8" y2="1">
+   <stop stop-color="#7cfab1"/><stop offset=".22" stop-color="#179c62"/><stop offset=".61" stop-color="#075838"/><stop offset="1" stop-color="#021a14"/>
+  </linearGradient>
+  <linearGradient id="metal" x2=".98" y2=".32">
+   <stop stop-color="#788e88"/><stop offset=".25" stop-color="#fffcdf"/><stop offset=".56" stop-color="#e4f2e9"/><stop offset=".61" stop-color="#9cadab"/><stop offset="1" stop-color="#47565b"/>
+  </linearGradient>
+  <linearGradient id="boots" x2=".15" y2="1">
+   <stop stop-color="#edf6dc"/><stop offset=".42" stop-color="#839e95"/><stop offset="1" stop-color="#324143"/>
+  </linearGradient>
+ </defs>
+ <path fill="url(#hood)" d="M34 43Q12 52 10 70L4 76H112Q86 68 82 51L68 34Z"/>
+ <path fill="#0d734c" stroke="none" d="M71 58Q87 73 104 74H78ZM16 73Q14 60 30 54L27 70Z"/>
+ <path d="M29 47Q19 64 26 77H75Q82 54 63 44Z"/>
+ <g fill="url(#metal)">
+  <path d="M19 77Q21 64 44 67L48 77L39 84Z"/>
+  <path d="M50 74Q60 60 72 70L69 82L54 85Z"/>
+  <path d="M20 77L36 78L34 91L16 92ZM54 78L69 79L67 96L50 94Z"/>
+  <path d="M31 49Q17 52 20 62Q24 71 49 65L51 55Z"/>
+  <path d="M68 45Q82 51 74 61Q68 68 43 66L42 56Z"/>
+ </g>
+ <g fill="url(#boots)">
+  <path d="M17 87Q24 92 34 88L34 97Q15 102 7 96Q5 91 17 87Z"/>
+  <path d="M51 90Q58 95 67 91L67 100Q53 105 41 99Q41 93 51 90Z"/>
+  <path d="M19 72Q27 67 37 74L33 83Q26 86 19 81ZM52 74Q60 69 70 75L67 85Q60 89 53 83Z"/>
+ </g>
+ <path d="M10 95Q22 99 33 94M44 98Q57 101 65 97M29 56L27 65M56 55L60 65M61 54L66 64M41 58L43 65M46 57L48 65" fill="none" stroke-width="1.6"/>
+ <path d="M14 42Q17 7 42 3Q68-2 79 21L90 39Q86 48 63 52L53 57L27 53L9 46Z" fill="url(#hood)"/>
+ <path d="M13 44Q19 12 39 10Q50 12 75 29L73 44Q67 53 40 55Z"/>
+ <path d="M21 28L31 16L40 13L65 27L62 42L53 51L36 53L23 44Z" fill="url(#metal)"/>
+ <path d="M22 28L35 32L37 36Q24 38 22 28M58 29L43 33L41 38Q55 39 58 29"/>
+ <path stroke="#ffe172" stroke-width="2.5" d="M27 32L32 34M46 35L53 33"/>
+ <path d="M39 30L35 41L43 40ZM30 46L34 43L46 43L51 47L44 46L34 47ZM29 39L29 45M54 40L54 45M36 49V50M40 48V50M44 48V49" stroke-width="1.6"/>
+ <path d="M13 39Q20 10 39 10L69 26M44 4Q69 2 77 21" stroke="#9cfac3" stroke-width="1.6" fill="none"/>
+ <path d="M61 50L78 44L69 54L47 57Z" fill="url(#hood)"/>
+ <circle cx="67" cy="51" r="5.1" fill="#e9bb52"/><circle cx="67" cy="51" r="2.6" fill="#fff1a6" stroke="none"/>
+</svg>
